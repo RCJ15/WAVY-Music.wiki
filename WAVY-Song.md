@@ -1,4 +1,4 @@
-**Summary:** *"A [Scriptable Object](https://docs.unity3d.com/Manual/class-ScriptableObject.html) that contains data about a single song stored in the WAVY Song List"*
+**Summary:** *"A [Scriptable Object](https://docs.unity3d.com/Manual/class-ScriptableObject.html) that contains data about a single song stored in the [WAVY Song List](https://github.com/RCJ15/WAVY-Music/wiki/WAVY-Song-List)"*
 
 To create a WAVY Song, right click in your project window and go to "Create/WAVY Song".
 
@@ -21,7 +21,7 @@ public double LoopStartPoint { get; }<br>
 public bool InSongList { get; }<br>
 <br>
 public bool HaveSongEvents { get; }<br>
-public List<WAVYSong.Event> SongEvents { get; }<br>
+public List<[WAVYSong.Event](https://github.com/RCJ15/WAVY-Music/wiki/WAVYSong.Event)> SongEvents { get; }<br>
 public Action<string> OnEventTrigger { get; }<br>
 
 ## Properties
